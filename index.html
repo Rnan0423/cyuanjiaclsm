@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>全嘉環境科技股份有限公司｜官方網站</title>
+  <meta name="description" content="全嘉環境科技股份有限公司－預拌混凝土製造、廢水回收再利用、工業園區工程與環保合規整合服務。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <!-- Tailwind Play CDN (適合快速開發；正式建議改為編譯版) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Noto Sans TC', 'ui-sans-serif', 'system-ui'] },
+          colors: { brand: { DEFAULT: '#14532d', light: '#22c55e', dark: '#0f3d21' } }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* 細節微調 */
+    html { scroll-behavior: smooth; }
+    .container { max-width: 1100px; }
+    .section-title { @apply text-2xl md:text-3xl font-extrabold text-gray-900; }
+    .card { @apply rounded-2xl shadow-md border border-gray-100 bg-white; }
+    .badge { @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-medium bg-emerald-50 text-emerald-700; }
+  </style>
+</head>
+<body class="font-sans text-gray-800">
+  <!-- 頂部導覽 -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+    <nav class="container mx-auto px-4 flex items-center justify-between h-16">
+      <a href="#home" class="flex items-center gap-2 font-extrabold text-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Zm1 14.59V20h-2v-3.41a6 6 0 1 1 2 0ZM12 8a4 4 0 0 0-1 7.874V11h2v4.874A4 4 0 0 0 12 8Z"/></svg>
+        全嘉環境科技
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-brand">關於我們</a>
+        <a href="#services" class="hover:text-brand">服務項目</a>
+        <a href="#cases" class="hover:text-brand">實績案例</a>
+        <a href="#licenses" class="hover:text-brand">設備與證照</a>
+        <a href="#news" class="hover:text-brand">最新消息</a>
+        <a href="#contact" class="hover:text-brand">聯絡我們</a>
+      </div>
+      <a href="#contact" class="hidden md:inline-flex items-center gap-2 bg-brand text-white px-4 py-2 rounded-xl shadow hover:bg-emerald-700 transition">
+        取得報價
+      </a>
+      <button id="menuBtn" class="md:hidden p-2" aria-label="開啟選單">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobileMenu" class="md:hidden hidden border-t">
+      <div class="px-4 py-3 space-y-2 text-sm">
+        <a href="#about" class="block">關於我們</a>
+        <a href="#services" class="block">服務項目</a>
+        <a href="#cases" class="block">實績案例</a>
+        <a href="#licenses" class="block">設備與證照</a>
+        <a href="#news" class="block">最新消息</a>
+        <a href="#contact" class="block">聯絡我們</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero 區 -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-emerald-50 to-white"></div>
+    <div class="container mx-auto px-4 py-20 md:py-28 relative">
+      <span class="badge">預拌混凝土｜廢水回收再利用｜工業園區工程</span>
+      <h1 class="mt-4 text-3xl md:text-5xl font-black leading-tight text-gray-900">
+        工業園區一站式工程與環保合規夥伴
+      </h1>
+      <p class="mt-4 text-gray-600 max-w-2xl">
+        我們專注於預拌混凝土製造（R-1107/R-1204 等資源化材料）、污水回收再利用與工程計畫書製作與送審，協助企業在品質、時程與合規之間達到最佳平衡。
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="#services" class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-brand text-white shadow hover:bg-emerald-700 transition">了解服務</a>
+        <a href="#contact" class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-gray-300 hover:border-brand transition">聯絡我們</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 關於我們 -->
+  <section id="about" class="py-16 md:py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title">關於我們</h2>
+      <p class="mt-4 text-gray-600 max-w-3xl">
+        全嘉環境科技股份有限公司位於屏東工業區，日處理量約 48 立方公尺，回收再利用達 97%。我們與在地產業緊密合作，熟悉園區規範、環保局與各項審查流程，提供從現地踏勘、工程規劃、圖說編製至完工文件的整體服務。
+      </p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="card p-6">
+          <div class="text-sm text-gray-500">優勢</div>
+          <div class="font-bold mt-1">合規與效率並重</div>
+          <p class="mt-2 text-gray-600">熟悉 R-1107、R-1201、R-1204、R-0403 等規範與審查。縮短溝通與補件時程。</p>
+        </div>
+        <div class="card p-6">
+          <div class="text-sm text-gray-500">品質</div>
+          <div class="font-bold mt-1">穩定材料與施工</div>
+          <p class="mt-2 text-gray-600">從材料檢驗至現場澆置與試體，提供完整品質紀錄。</p>
+        </div>
+        <div class="card p-6">
+          <div class="text-sm text-gray-500">團隊</div>
+          <div class="font-bold mt-1">跨域專業</div>
+          <p class="mt-2 text-gray-600">土木、環工、製造與文件工程團隊，讓您專注本業。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服務項目 -->
+  <section id="services" class="py-16 md:py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title">服務項目</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="card p-6">
+          <div class="badge mb-2">材料與製造</div>
+          <div class="font-bold text-lg">預拌混凝土與資源化材料</div>
+          <ul class="mt-3 text-gray-600 list-disc list-inside space-y-1">
+            <li>CLSM 回填（R-1107、R-1204）</li>
+            <li>客製配比與出貨紀錄</li>
+            <li>試體與檢驗報告</li>
+          </ul>
+        </div>
+        <div class="card p-6">
+          <div class="badge mb-2">工程與圖說</div>
+          <div class="font-bold text-lg">前點工程計畫書與送審</div>
+          <ul class="mt-3 text-gray-600 list-disc list-inside space-y-1">
+            <li>平面/剖面/坐標定位圖</li>
+            <li>坡度、排水、鋪面設計</li>
+            <li>表單與附件彙整</li>
+          </ul>
+        </div>
+        <div class="card p-6">
+          <div class="badge mb-2">合規服務</div>
+          <div class="font-bold text-lg">環保與水務文件</div>
+          <ul class="mt-3 text-gray-600 list-disc list-inside space-y-1">
+            <li>污水下水道系統資料表</li>
+            <li>廢清書變更與掛文</li>
+            <li>SDS/檢測報告彙整</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 實績案例 -->
+  <section id="cases" class="py-16 md:py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title">實績案例</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="card overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?q=80&w=1200&auto=format&fit=crop" alt="工區照片" class="w-full h-48 object-cover"/>
+          <div class="p-6">
+            <div class="font-bold">屏東工業區道路回填</div>
+            <p class="mt-2 text-gray-600">CLSM 回填 120m，含既有管線保護、標線復原與查驗。</p>
+          </div>
+        </div>
+        <div class="card overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1541881856704-3c10165f0873?q=80&w=1200&auto=format&fit=crop" alt="工區照片" class="w-full h-48 object-cover"/>
+          <div class="p-6">
+            <div class="font-bold">廢水回收系統改善</div>
+            <p class="mt-2 text-gray-600">沉砂池優化與回收率提升，日處理量 48 m³、回收率 97%。</p>
+          </div>
+        </div>
+        <div class="card overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1534723452862-4c874018d66d?q=80&w=1200&auto=format&fit=crop" alt="工區照片" class="w-full h-48 object-cover"/>
+          <div class="p-6">
+            <div class="font-bold">前點工程計畫書</div>
+            <p class="mt-2 text-gray-600">含坐標定位圖、剖面圖、排水設計與施工計畫，通過園區審查。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 設備與證照 -->
+  <section id="licenses" class="py-16 md:py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title">設備與證照</h2>
+      <div class="mt-8 grid md:grid-cols-4 gap-6">
+        <div class="card p-6 text-center">
+          <div class="text-4xl font-black">3</div>
+          <div class="text-gray-500 mt-1">混凝土車</div>
+        </div>
+        <div class="card p-6 text-center">
+          <div class="text-4xl font-black">2</div>
+          <div class="text-gray-500 mt-1">實驗設備</div>
+        </div>
+        <div class="card p-6 text-center">
+          <div class="text-4xl font-black">97%</div>
+          <div class="text-gray-500 mt-1">回收再利用率</div>
+        </div>
+        <div class="card p-6 text-center">
+          <div class="text-4xl font-black">ISO</div>
+          <div class="text-gray-500 mt-1">品質/環境管理</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新消息 -->
+  <section id="news" class="py-16 md:py-20">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title">最新消息</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <article class="card p-6">
+          <div class="text-sm text-gray-500">2025-09-01</div>
+          <a href="#" class="block font-bold mt-1">官網上線與服務升級公告</a>
+          <p class="mt-2 text-gray-600">新增線上諮詢、文件上傳與案件追蹤功能（預告）。</p>
+        </article>
+        <article class="card p-6">
+          <div class="text-sm text-gray-500">2025-08-15</div>
+          <a href="#" class="block font-bold mt-1">回收再利用效率提升</a>
+          <p class="mt-2 text-gray-600">產線優化，日處理量 48 m³，回收率提升至 97%。</p>
+        </article>
+        <article class="card p-6">
+          <div class="text-sm text-gray-500">2025-07-20</div>
+          <a href="#" class="block font-bold mt-1">案例分享：CLSM 管線回填</a>
+          <p class="mt-2 text-gray-600">以 R-1107 配比，縮短工期 20%，降低後續維修率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 聯絡我們 -->
+  <section id="contact" class="py-16 md:py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title">聯絡我們</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-8">
+        <form class="card p-6 space-y-4" onsubmit="submitForm(event)">
+          <div>
+            <label class="text-sm text-gray-600">您的姓名</label>
+            <input required type="text" class="mt-1 w-full rounded-xl border-gray-300 focus:border-brand focus:ring-brand" placeholder="王小明" />
+          </div>
+          <div>
+            <label class="text-sm text-gray-600">聯絡電話</label>
+            <input type="tel" class="mt-1 w-full rounded-xl border-gray-300 focus:border-brand focus:ring-brand" placeholder="09xx-xxx-xxx" />
+          </div>
+          <div>
+            <label class="text-sm text-gray-600">電子郵件</label>
+            <input type="email" class="mt-1 w-full rounded-xl border-gray-300 focus:border-brand focus:ring-brand" placeholder="you@example.com" />
+          </div>
+          <div>
+            <label class="text-sm text-gray-600">需求說明</label>
+            <textarea rows="4" class="mt-1 w-full rounded-xl border-gray-300 focus:border-brand focus:ring-brand" placeholder="請簡述工程/材料需求、地點與期程"></textarea>
+          </div>
+          <button class="w-full bg-brand text-white rounded-xl py-3 font-bold hover:bg-emerald-700">送出</button>
+          <p id="formMsg" class="text-sm text-gray-500"></p>
+        </form>
+        <div class="card p-6">
+          <div class="font-bold">公司資訊</div>
+          <ul class="mt-3 text-gray-600 space-y-1">
+            <li>公司：全嘉環境科技股份有限公司</li>
+            <li>地址：屏東工業區（示意，可改成完整地址）</li>
+            <li>電話：08-xxx-xxxx（示意）</li>
+            <li>電子信箱：service@example.com</li>
+            <li>統編：xxxxxxxx</li>
+          </ul>
+          <div class="mt-6">
+            <iframe class="w-full h-56 rounded-xl" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.616!2d120.499!3d22.672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e135c7b0c%3A0x0000000000000000!2z5Y-w5p2x5ZyS5pyD5YyX5ZKM5bel5aSn5ZyS5qmf6Y6u!5e0!3m2!1szh-TW!2stw!4v1700000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 border-t">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-gray-500">© <span id="year"></span> 全嘉環境科技股份有限公司．版權所有</div>
+      <div class="text-sm text-gray-500">隱私權政策｜使用條款</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+    function submitForm(e){
+      e.preventDefault();
+      const msg = document.getElementById('formMsg');
+      msg.textContent = '已收到！此示範表單目前僅在本機顯示成功訊息。實際上線可串接表單服務（如 Netlify Forms、Formspree）或自家後端。';
+    }
+  </script>
+</body>
+</html>
